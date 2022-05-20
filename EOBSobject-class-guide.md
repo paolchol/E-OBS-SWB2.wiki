@@ -1,5 +1,3 @@
-# EOBSobject class guide
-
 ## Introduction
 
 E-OBS data are bla bla...
